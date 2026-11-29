@@ -1,0 +1,8 @@
+Category : Hardware
+H101,Screw,3000,OK
+H102,Hammer,50000,OVERSTOCK
+category total: 53000
+Category : Stationary
+P101,Pencil,250,OK
+P102,Pen,1000,OK
+category total: 1250
