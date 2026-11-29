@@ -1,0 +1,5 @@
+S101,Aishwarya,B101,20
+S101,Aishwarya,B102,30
+S101,Aishwarya,B107,40
+F101,khush,B11,31
+F101,khush,B12,35
