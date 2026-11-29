@@ -1,0 +1,4 @@
+P101,Pencil,Stationary,5,50,20
+P102,Pen,Stationary,10,100,30
+H101,Screw,Hardware,3,1000,300
+H102,Hammer,Hardware,500,100,20
